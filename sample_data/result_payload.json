@@ -1,0 +1,26 @@
+{
+  "lead_idempotency_key": "telegram:ivan_petrov:2026-02-19",
+  "status": "processed",
+  "normalized": {
+    "name": "Иван Петров",
+    "phone": "+79991112233",
+    "email": "unknown",
+    "request": "Хочу настроить процесс: заявка → CRM → уведомления",
+    "source": "telegram"
+  },
+  "next_actions": [
+    "create_or_update_crm_lead",
+    "write_to_google_sheet",
+    "notify_responsible"
+  ],
+  "log": {
+    "steps": [
+      "validate",
+      "normalize",
+      "route",
+      "write",
+      "notify"
+    ],
+    "errors": []
+  }
+}
